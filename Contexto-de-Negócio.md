@@ -1,8 +1,8 @@
->## Caracterização 
+## Caracterização 
 
->O projeto em questão trata-se de um sistema facilitador de conexões entre prestadores serviços e anunciantes exclusivamente físicos, em um breve resumo o sistema é composto por cadastros e vínculos de anunciantes que tem por definição  qualquer usuário do sistema que possua uma necessidade de ou problema a ser resolvido, e prestadores de serviços que tem por sua vez a definição de um usuário que compete qualquer tipo de serviço em potencial, fazendo o uso de uma interface visual, um mapa, um chat e categorias de serviços previamente determinadas, é possível oferecer ao usuário a oportunidade de negociar seu serviço de forma simples agradável e usual.
+O projeto em questão trata-se de um sistema facilitador de conexões entre prestadores serviços e anunciantes exclusivamente físicos, em um breve resumo o sistema é composto por cadastros e vínculos de anunciantes que tem por definição  qualquer usuário do sistema que possua uma necessidade de ou problema a ser resolvido, e prestadores de serviços que tem por sua vez a definição de um usuário que compete qualquer tipo de serviço em potencial, fazendo o uso de uma interface visual, um mapa, um chat e categorias de serviços previamente determinadas, é possível oferecer ao usuário a oportunidade de negociar seu serviço de forma simples agradável e usual.
 
->## Cenários Possíveis
+>### Cenários Possíveis
 
 > - Um técnico hidráulico trabalha 8 horas por dia e julga que possui tempo livre para exercer algum serviço informal, assim resolvendo divulgar seus serviços utilizado um aplicativo intermediador de prestadores de serviço e clientes em potencial. O técnico com seu cadastro efetuado, encontra um anuncio de serviço nas proximidades de sua residência, então o mesmo entra em contato com o anunciante e por meio de nosso sistema consegue combinar via chat o valor e detalhes do serviço a ser prestado.
 
